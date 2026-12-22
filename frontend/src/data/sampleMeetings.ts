@@ -1,0 +1,86 @@
+import type { MeetingRecord } from '@/types/dashboard';
+
+/**
+ * SAMPLE DATA ONLY — Phase 2 Frontend Preview
+ * Static meeting records separated from UI components.
+ * Google Calendar is NOT connected in Phase 2.
+ */
+export const SAMPLE_MEETINGS: MeetingRecord[] = [
+  {
+    id: 'mtg-1',
+    title: 'Q1 Brand Retainer Check-in',
+    customerName: 'Harbor Studio',
+    date: '2026-12-21',
+    time: '11:00',
+    durationMinutes: 30,
+    platform: 'Google Meet',
+    status: 'Upcoming',
+    notes: 'Review overdue invoice INV-2041 payout timing and January scope.',
+  },
+  {
+    id: 'mtg-2',
+    title: 'Proposal Walkthrough',
+    customerName: 'Northwind Co.',
+    date: '2026-12-21',
+    time: '15:30',
+    durationMinutes: 45,
+    platform: 'Zoom',
+    status: 'Upcoming',
+    notes: 'Discuss booking page addition requested by Maya Lin.',
+  },
+  {
+    id: 'mtg-3',
+    title: 'Monthly Bookkeeping Sync',
+    customerName: 'Claire Bennett CPA',
+    date: '2026-12-22',
+    time: '10:00',
+    durationMinutes: 30,
+    platform: 'Google Meet',
+    status: 'Upcoming',
+    notes: 'Finalize Q4 contractor expenses.',
+  },
+  {
+    id: 'mtg-4',
+    title: 'Packaging Print Review',
+    customerName: 'Oakridge Retail',
+    date: '2026-12-24',
+    time: '14:00',
+    durationMinutes: 45,
+    platform: 'Zoom',
+    status: 'Upcoming',
+    notes: 'Confirm Option B dielines before printer submission.',
+  },
+  {
+    id: 'mtg-5',
+    title: 'Renewal & Quarterly Billing',
+    customerName: 'Lumen Labs',
+    date: '2026-12-28',
+    time: '09:30',
+    durationMinutes: 30,
+    platform: 'Phone Call',
+    status: 'Upcoming',
+    notes: 'Review renewal terms and Q1 milestones.',
+  },
+  {
+    id: 'mtg-6',
+    title: 'Kickoff Strategy Session',
+    customerName: 'Cedar & Pine',
+    date: '2026-12-18',
+    time: '13:00',
+    durationMinutes: 60,
+    platform: 'Google Meet',
+    status: 'Completed',
+    notes: 'Completed initial discovery and shared launch outline.',
+  },
+  {
+    id: 'mtg-7',
+    title: 'Storefront Audit Debrief',
+    customerName: 'Brightleaf Goods',
+    date: '2026-12-15',
+    time: '11:30',
+    durationMinutes: 45,
+    platform: 'Zoom',
+    status: 'Completed',
+    notes: 'Delivered final conversion audit recommendations.',
+  },
+];
